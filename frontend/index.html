@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Intelligent OS Log Analysis Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🖥 Intelligent OS Log Analysis & Prediction</h1>
+
+<div class="card">
+    <h2>System Failure</h2>
+    <p id="failure">Checking...</p>
+</div>
+
+<div class="card">
+    <h2>Suspicious Event</h2>
+    <p id="anomaly">Checking...</p>
+</div>
+
+<div class="card">
+    <h2>Latest Alert</h2>
+    <p id="alertBox">Waiting for alerts...</p>
+</div>
+
+<div class="card">
+    <h2>System Statistics</h2>
+    <p>Total Logs: <span id="totalLogs">0</span></p>
+    <p>Total Failures: <span id="totalFailures">0</span></p>
+    <p>Total Anomalies: <span id="totalAnomalies">0</span></p>
+</div>
+
+<div class="card">
+    <h2>Recent Alerts</h2>
+    <table id="alertTable" border="1" style="width:100%">
+        <thead>
+            <tr>
+                <th>Type</th>
+                <th>Description</th>
+                <th>Severity</th>
+                <th>Time</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+
+<button onclick="getPrediction()">Run Prediction</button>
+
+<script src="script.js"></script>
+</body>
+</html>

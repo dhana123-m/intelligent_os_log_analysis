@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+mlxtend
+mysql-connector-python
+flask
+matplotlib
+seaborn
+joblib
